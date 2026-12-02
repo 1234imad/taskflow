@@ -1,0 +1,103 @@
+{
+  "name": "architectui-angular-free",
+  "version": "3.4.1",
+  "description": "Modern Angular 22 admin dashboard template with Bootstrap 5, Chart.js, and NgRx (zoneless)",
+  "keywords": [
+    "angular",
+    "angular-22",
+    "admin",
+    "dashboard",
+    "template",
+    "bootstrap",
+    "bootstrap-5",
+    "admin-template",
+    "angular-dashboard",
+    "responsive",
+    "chart.js",
+    "ngrx",
+    "typescript",
+    "free",
+    "open-source"
+  ],
+  "author": "DashboardPack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DashboardPack/architectui-angular-free.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DashboardPack/architectui-angular-free/issues"
+  },
+  "homepage": "https://dashboardpack.com",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "build:prod": "ng build --configuration production --base-href /architectui-angular-free/",
+    "test": "ng test",
+    "lint": "ng lint",
+    "e2e": "echo 'E2E testing can be added with Cypress, Playwright, or WebDriver if needed'"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^22.2.6",
+    "@angular/cdk": "^22.2.7",
+    "@angular/common": "^22.2.6",
+    "@angular/compiler": "^22.2.6",
+    "@angular/core": "^22.2.6",
+    "@angular/forms": "^22.2.6",
+    "@angular/localize": "^22.2.6",
+    "@angular/platform-browser": "^22.2.6",
+    "@angular/platform-browser-dynamic": "^22.2.6",
+    "@angular/router": "^22.2.6",
+    "@fortawesome/angular-fontawesome": "^5.1.0",
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "@fortawesome/fontawesome-svg-core": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "@ng-bootstrap/ng-bootstrap": "^21.0.0",
+    "@ngrx/store": "^22.0.1",
+    "@ngrx/store-devtools": "^22.0.1",
+    "@ngx-loading-bar/core": "^7.0.1",
+    "@ngx-loading-bar/router": "^7.0.1",
+    "@popperjs/core": "^2.11.8",
+    "animate-sass": "^0.8.2",
+    "bootstrap": "^5.3.9",
+    "chart.js": "^4.6.1",
+    "chartjs-plugin-annotation": "^3.1.0",
+    "chartjs-plugin-datalabels": "^2.2.0",
+    "lodash-es": "^4.18.1",
+    "ng2-charts": "^11.0.0",
+    "pe7-icon": "^1.0.4",
+    "rxjs": "^7.8.2",
+    "sass": "^1.108.2",
+    "tslib": "^2.9.1"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "tmp": "^0.2.4",
+    "external-editor": {
+      "tmp": "^0.2.4"
+    }
+  },
+  "devDependencies": {
+    "@angular/build": "^22.2.7",
+    "@angular/cli": "^22.2.7",
+    "@angular/compiler-cli": "^22.2.6",
+    "@angular/language-service": "^22.2.6",
+    "@types/jasmine": "^6.0.0",
+    "@types/node": "^26.6.6",
+    "angular-eslint": "^22.7.0",
+    "eslint": "^10.15.0",
+    "istanbul-lib-instrument": "^6.0.3",
+    "jasmine-core": "~6.2.0",
+    "karma": "~6.4.4",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "~2.2.1",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "^2.3.0",
+    "ts-node": "~10.9.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.72.2"
+  }
+}

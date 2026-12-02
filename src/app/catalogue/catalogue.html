@@ -1,0 +1,19 @@
+<h1>{{ title | uppercase }}</h1>
+@for (product of produit(); track product.id) {
+  <app-produit-card [product]="product"></app-produit-card>
+}
+<hr>
+<h2>Mon panier</h2>
+@if (panier.produit().length === 0) {
+  <p>Le panier est vide.</p>
+}
+<ul>
+  @for (p of panier.produit(); track $index) {
+    <li>
+      {{ p.nom }} : {{ p.prix }} DH
+      <button (click)="panier.supprimer($index)">Supprimer</button>
+    </li>
+  }
+</ul>
+<p>Nombre de produits : {{ panier.totalProduits() }}</p>
+<p>Total : {{ panier.totalPrix() }} DH</p>

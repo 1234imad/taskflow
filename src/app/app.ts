@@ -1,10 +1,13 @@
 import { Component } from '@angular/core';
-import { TaskFlow } from './task-flow/task-flow';
+import { Header } from './header/header';
+import { Aside } from './aside/aside';
+import { Footer } from './footer/footer';
+import { Catalogue } from './catalogue/catalogue';
 
 @Component({
   selector: 'app-root',
-  imports: [TaskFlow],
+  imports: [Header, Aside, Footer, Catalogue],
   templateUrl: './app.html',
-  styleUrl: './app.css',
+  styleUrl: './app.css'
 })
 export class App {}

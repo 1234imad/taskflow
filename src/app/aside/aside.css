@@ -1,0 +1,25 @@
+:host {
+  display: block;
+}
+
+p {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 0.8rem;
+  background: rgb(255 255 255 / 8%);
+  color: #f4f7fc;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+p::before {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #58a6ff;
+  content: '';
+}
